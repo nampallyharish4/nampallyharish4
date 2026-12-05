@@ -92,7 +92,7 @@ Restaurant management system architected on Spring Boot microservices.
 <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
 <img src="https://img.shields.io/badge/JUnit-25A162?style=flat-square&logo=junit5&logoColor=white" />
 </p>
-![Image](https://img.shields.io/badge/View_Repository-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8)
+<a href="https://github.com/nampallyharish4/orderly-table"><img src="https://img.shields.io/badge/View_Repository-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View Repository" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -114,7 +114,7 @@ Full-stack billing, order processing, and inventory management platform for cafe
 <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" />
 <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
 </p>
-![Image](https://img.shields.io/badge/View_Repository-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8)
+<a href="https://github.com/nampallyharish4/coffee-shop-management"><img src="https://img.shields.io/badge/View_Repository-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View Repository" /></a>
 
 </td>
 </tr>
@@ -138,7 +138,7 @@ AI recipe generation and discovery platform powered by OpenAI GPT-4o.
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
 <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" />
 </p>
-![Image](https://img.shields.io/badge/View_Repository-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8)
+<a href="https://github.com/nampallyharish4/ChefMate"><img src="https://img.shields.io/badge/View_Repository-0f2027?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View Repository" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -151,7 +151,7 @@ Explore complete technical write-ups, architecture breakdowns, and live demos on
 🖥️ Live hosted demos and project previews
 📄 Latest resume & quick contact channels
 <br/>
-![Image](https://img.shields.io/badge/Visit_Portfolio-38BDF8?style=for-the-badge&logo=netlify&logoColor=0f2027)
+<a href="https://nampally-harish-portfolio.netlify.app"><img src="https://img.shields.io/badge/Visit_Portfolio-38BDF8?style=for-the-badge&logo=netlify&logoColor=0f2027" alt="Visit Portfolio" /></a>
 
 </td>
 </tr>
