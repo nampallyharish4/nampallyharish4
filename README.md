@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Nampally%20Harish&fontSize=50&fontColor=ffffff&fontAlignY=34&desc=Java%20Backend%20%26%20Full%20Stack%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Nampally Harish" />
+<img src="https://raw.githubusercontent.com/nampallyharish4/nampallyharish4/main/header.svg" alt="Nampally Harish — Java Backend and Full Stack Developer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Java+17+%7C+Spring+Boot+%7C+Microservices;REST+APIs+%7C+JPA+%2F+Hibernate+%7C+PostgreSQL;Docker+%7C+GitHub+Actions+%7C+AWS;Open+to+SDE+Roles+in+Hyderabad%2C+Bangalore%2C+Chennai+%26+Remote" alt="Typing SVG" />
